@@ -36,4 +36,3 @@ A content-based Movie Recommendation System built using Python and Streamlit. Th
 4. Retrieves the top 10 most similar movies.
 5. Fetches movie posters from the TMDb API.
 6. Displays recommendations in a 2 × 5 grid layout.
-
